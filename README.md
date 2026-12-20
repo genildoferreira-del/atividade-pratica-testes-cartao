@@ -64,7 +64,23 @@ A aprovação e a modalidade do cartão são determinadas pelas seguintes regras
 
 ## 4. Como Executar os Testes
 
-Instale as dependências:
+### 1. Clonar o repositório
+```bash
+git clone [https://github.com/genildoferreira-del/atividade-pratica-testes-cartao.git](https://github.com/genildoferreira-del/atividade-pratica-testes-cartao.git)
+cd atividade-pratica-testes-cartao
+```
 
+### 2. Instalar as dependências
 ```bash
 npm install
+```
+
+### 3. Executar os testes com relatório de cobertura
+```bash
+npm test -- --coverage
+```
+
+### 4. Verificar a formatação do código (Prettier)
+```bash
+npx prettier --check tests/solicitaCartao.test.js
+```
