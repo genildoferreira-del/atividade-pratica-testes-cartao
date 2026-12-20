@@ -1,5 +1,15 @@
 # Atividade Prática – Testes Automatizados de Solicitação de Cartão de Crédito
 
+## Identificação do Grupo
+
+**GRUPO 12**
+
+### Integrantes
+- Jefferson da Rocha Teodoro — Matrícula: 2025014000
+- Thalis Leandro Bezerra de Lima — Matrícula: 2025014171
+- Genildo da Silva Ferreira — Matrícula: 2025013782
+- Thalyson de Sousa Batista Maia — Matrícula: 2025014206
+
 ## 1. Cenário
 
 Uma instituição financeira disponibiliza uma aplicação responsável por analisar solicitações de cartão de crédito. A função `solicitarCartao()`, implementada no arquivo `src/solicitaCartao.js`, recebe quatro parâmetros:
