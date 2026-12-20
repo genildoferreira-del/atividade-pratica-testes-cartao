@@ -67,3 +67,4 @@ A aprovação e a modalidade do cartão são determinadas pelas seguintes regras
 Instale as dependências:
 
 ```bash
+npm install
